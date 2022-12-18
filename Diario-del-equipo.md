@@ -160,7 +160,7 @@ Resumen de total de reuniones empleadas en el equipo 
 
     Total de tiempo empleado en reuniones presenciales: 0 
 
-    Total de tiempo empleado en reuniones virtuales: 17 horas 
+    Total de tiempo empleado en reuniones virtuales: 22 horas 
 
  
 ## Plantilla de Commits 
