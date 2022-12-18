@@ -28,7 +28,7 @@
 
 Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
 -- | -- | -- | -- | -- | -- | --
-Borrego Caraballo, Francisco Javier | 68 | 1052 | 37 | 6 | 8 | Descripción breve
+Borrego Caraballo, Francisco Javier | 70 | 1052 | 37 | 6 | 8 | Descripción breve
 Estrada Ornedo, Rafael | 69 | 1252 | 44 | ZZ | II | Descripción breve
 Pérez Santacruz, José Luis | 72 | 22 | 1549 | 8 | 9 | Añadir y eliminar censo por atributos de estado civil y nacionalidad 
 Orozco Bernárdez-Zerpa, Francisco de Paula |75| 45 | 1323 | 9 | 11 | Atributo 'public' en votación, añadir y eliminar del censo de una votación publica al usuario logueado, traducción al español y realización de 4 pruebas de modelo y 5 de selenium de métodos y vistas implementadas.
