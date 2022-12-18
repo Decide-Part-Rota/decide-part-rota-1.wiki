@@ -167,13 +167,13 @@ Resumen de total de reuniones empleadas en el equipo 
 
 La plantilla de Commits acordada por los tres equipos de decide-part-rota es la siguiente:
 
-<type>: <description>
+"<type>: <description>"
 
 [optional body]
 
 (Important this is template to be erase before you do a commit. DO NOT FORGET TO ERASE ALL THE INFO IN THIS TEMPLATE!)
 
-Types of <type>:
+Types of "<type>":
 
 	fix: this commit patches a bug in your codebase
 
@@ -181,9 +181,9 @@ Types of <type>:
 
 	test: this commit introduces new test for a funtionality in the codebase
 
-<description> An usuful an short summary  of the work done in the commit
+"<description>" An usuful an short summary  of the work done in the commit
 
-<body> A more in depth description of the new functionality (optional)
+"<body>" A more in depth description of the new functionality (optional)
  
 
 ## Procedimiento de Registro de Issues
