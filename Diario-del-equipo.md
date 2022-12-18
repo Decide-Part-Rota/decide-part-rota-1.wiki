@@ -177,7 +177,7 @@ La plantilla de Commits acordada por los tres equipos de decide-part-rota es la 
  
 
 ## Estrategia de ramificación y forks 
-
+wfqfwf
  
 
 ## Tareas e Incidencias 
