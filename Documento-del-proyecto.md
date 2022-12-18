@@ -60,11 +60,55 @@ de terceros</li>
 fundamentales. Se usarán palabras para resumir el proyecto presentado. 
 Contendrá, al menos la siguiente información:</p>
 <h3><a id="user-content-descripción-del-sistema-1500-palabras-aproximadamente" class="anchor" aria-hidden="true" href="https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto#descripción-del-sistema-1500-palabras-aproximadamente"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3>Descripción del sistema (1.500 palabras aproximadamente)</h3>
-<p>Se explicará el sistema desarrollado desde un punto de vista 
-funcional y arquitectónico. Se hará una descripción tanto funcional como
- técnica de sus componentes y su relación con el resto de subsistemas. 
-Habrá una sección que enumere explícitamente cuáles son los cambios que 
-se han desarrollado para el proyecto.</p>
+<p>El propósito del proyecto consiste en integrar nuevos cambios realizando un incremento funcional sobre un sistema heredado. En este caso el sistema dado se trata de “Decide”, una aplicación que describe el modelo e implementa funcionalidad básica para realizar votaciones. Dicha aplicación está dividida en distintos módulos con distintas funcionalidades: 
+
+    Census: Este módulo se encarga de gestionar las funciones relacionadas con añadir usuarios a una votación para permitirles votar. Actualmente la aplicación solo deja crear censo desde la vista de administrador que proporciona django detallando el id del votante y el id de la votación. 
+
+    Voting: Responsable de la gestión de votos. Define los atributos que debe tener una votación. También describe la clase ‘question’ que se refiere a la pregunta que debe tener la votación y sus opciones. 
+
+    Visualizer: Gestiona la representación de los resultados obtenidos. 
+
+    Cabina de votación: Interfaz para votar. Este subsistema se encarga de mostrar la interfaz de voto de una votación en concreto, permitiendo al votante votar de la forma más sencilla posible. 
+
+    Post-procesado: Subsistema encargado de gestionar el procesado de los datos resultados de la votación. 
+
+    MixNet: Subsistema encargado del recuento de votos. También lleva a cabo un proceso por el cual desliga a los usuarios de sus votos para que el voto sea anónimo. 
+
+    Autenticación: Subsistema responsable de la gestión de usuarios, sus atributos y sus métodos de registro y logueo. 
+
+Cada módulo tiene un archivo llamado tests.py en el cual prueba las funcionalidades implementadas. También posee cada uno un views.py para definir la lógica de las funcionalidades y plantillas. 
+
+Muchos de los subsistemas tienen relación entre ellos. Está claro que el subsistema de cabina de votación puede verse afectado por los cambios en el de votación. Por ejemplo, si se añade un atributo nuevo a la votación, las interfaces que muestran los datos deberán recoger dicho cambio y ser actualizados. No solo existe la dependencia entre estos dos módulos, también se pueden encontrar en otros dependiendo de la propuesta del incremento. 
+
+Nuestro equipo ha decidido repartir estos módulos de tal forma que cada grupo es responsable de una parte de la aplicación y en caso de que surjan conflictos o dependencias se generen incidencias entre nosotros. Nuestro grupo part-rota-1 ha escogido hacerse cargo del módulo censo, aunque también hemos implementado cambios para el módulo visualizer y voting con el fin de generar más dependencias entre grupo. 
+
+Los cambios que se han desarrollado son: 
+
+    Atributo público para voting: Con el fin de crear votaciones públicas, que son aquellas en las que puede votar cualquier usuario, se ha añadido un atributo boolean al modelo de voting con el fin de diferenciar aquellas privadas de públicas. 
+
+    Crear y eliminar censos por grupo según atributos de usuario: Se ha dividido esta tarea en dos subtareas: una para los atributos de usuario edad y género, y otra para los atributos de nacionalidad y estado civil. Esta funcionalidad permite a los administradores crear muchos censos de forma simultánea o eliminarlos para la misma votación poniendo restricciones a los atributos de los usuarios a añadir o eliminar. Por ejemplo se puede añadir a un grupo de usuarios de edades que seleccione el administrador a partir de un formulario al censo de una votación. Para esta funcionalidad también se ha pedido al grupo Rota 3, encargados del módulo de autenticación, que añadan los atributos necesarios a los usuarios. 
+
+    Usuario logueado puede unirse o eliminarse al censo de una votación pública: Esta funcionalidad consiste en mostrar una vista a los usuarios logueados con las votaciones públicas. Tendrán un botón para unirse al censo en caso de querer votar y en caso de que ya estén en el censo de una votación podrán salir. 
+
+    Crear y eliminar censo: Como administrador se puede seleccionar una votación y un usuario por sus nombres y crear o eliminar el censo determinado. 
+
+    Importar censo desde un fichero csv: Permite al administrador crear censos descritos en un fichero csv. 
+
+    Exportar censo como fichero csv: Permite al administrador exportar los objetos guardados en la base de datos como ficheros csv. 
+
+    Workflow de despliegue: Se ha descrito un workflow para github actions que se efectúa cuando se hace un push a la rama main y tras comprobar que pasa los tests. El workflow crea la imagen con docker compose build y la sube a github. 
+
+    Workflow de tests: Se describe un workflow para la github actions que se efectúa cuando se realiza un push en cualquier rama del repositorio. Dicho workflow comprueba que todos los tests son pasados correctamente además de un análisis estático proporcionado por codacy. 
+
+    Traducción de las vistas al español y al ruso: Se ha implementado una funcionalidad que cambia el idioma de las vistas de la aplicación ofreciendo inglés, español y ruso. 
+
+    Interfaz de inicio: Se ha creado una interfaz a la que el usuario es redirigido una vez se ha logueado. 
+
+    Gráfica con resultados: Imprimir en la vista de los resultados de una votación una gráfica que muestre dichos resultados. 
+
+    Métricas de la votación: Mostrar en la misma vista de los resultados, parámetros como el ganador, el perdedor y los votos de cada opción. 
+
+Se han creado a su vez tests de modelos (aquellos que comprueban el correcto funcionamiento de las clases), unitarios y de selenium para la mayoría de las funcionalidades. </p>
 <h3><a id="user-content-visión-global-del-proceso-de-desarrollo-1500-palabras-aproximadamente" class="anchor" aria-hidden="true" href="https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto#visión-global-del-proceso-de-desarrollo-1500-palabras-aproximadamente"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3>Visión global del proceso de desarrollo (1.500 palabras aproximadamente)</h3>
 <p>Debe dar una visión general del proceso que ha seguido enlazándolo 
 con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que
