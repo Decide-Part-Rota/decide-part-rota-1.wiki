@@ -34,7 +34,7 @@ Estrada Ornedo, Rafael | 69 | 44 | 1252 | 8 | 10 | Crear y eliminar censo por at
 Pérez Santacruz, José Luis | 72 | 22 | 1549 | 8 | 9 | Añadir y eliminar censo por atributos de estado civil y nacionalidad.
 Orozco Bernárdez-Zerpa, Francisco de Paula |75| 45 | 1323 | 9 | 11 | Atributo 'public' en votación, añadir y eliminar del censo de una votación publica al usuario logueado, traducción al español y realización de 4 pruebas de modelo y 5 de selenium de métodos y vistas implementadas.
 Soto Berenguer, Victor | 80 | 43 | 1740 | 8 | 11 | Interfaz de usuario de censo donde se puede añadir a un usuario a una votación, eliminar a un usuario de una votación, importar censo desde fichero csv, exportar censo a fichero csv, tests unitarios y de vista con selenium de estas funcionalidades, actualización del workflow con despliegue automático a DockerHub y workflow de pruebas para las ramas de desarrollo.
-TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve
+TOTAL | 366| 191| 6916| 39| 58| Descripción breve
 
 
 <p>La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:</p>
