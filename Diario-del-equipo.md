@@ -150,17 +150,39 @@ decide-part-rota-1 
 * Acuerdo 2022-05-01: pasar todos los cambios ya completos y funcionales al fork principal. 
 
 
+***
+**Acta 2022-06**
+
+* Fecha de reunión: 18/12/2022 
+
+* Asistentes:  
+
+* Víctor Soto Berenguer 
+
+* Francisco de Paula Orozco Bernárdez-Zerpa 
+
+* Rafael Estrada Ornedo
+
+* Miembros del grupo decide-part-rota-3: José Manuel Martín Luque y Alfonso Cadenas Morales
+
+**Acuerdos tomados:**
+
+* Acuerdo 2022-06-01: poner en común cambios
+
+* Acuerdo 2022-06-02: arreglo docker
+
+
 Resumen de total de reuniones empleadas en el equipo 
 
-    Total de reuniones: 3 
+    Total de reuniones: 6
 
     Total de reuniones presenciales: 0 
 
-    Total de reuniones virtuales: 3 
+    Total de reuniones virtuales: 6
 
     Total de tiempo empleado en reuniones presenciales: 0 
 
-    Total de tiempo empleado en reuniones virtuales: 22 horas 
+    Total de tiempo empleado en reuniones virtuales: 32 horas 
 
  
 ## Plantilla de Commits 
