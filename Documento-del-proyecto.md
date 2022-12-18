@@ -150,9 +150,13 @@ Igual de importante es establecer una plantilla de pull request debido a que la 
 Todo lo anterior, junto con una buena gestión del código fuentes (mediante GitHub), una buena gestión de equipo y un buen proceso de gestión del despliegue, es imprescindible para una buena evolución de y gestión de la configuración. 
 
 Propuestas para el año que viene: 
+<ul>
 
-Añadir una barra de navegación para el módulo de censo, para poder acceder a las funcionalidades implementadas sin necesidad de escribir en la URL. 
+<li>Añadir una barra de navegación para el módulo de censo, para poder acceder a las funcionalidades implementadas sin necesidad de escribir en la URL.</li>
 
-Automatización de respuestas en preguntas repetidas. Por ejemplo: tengo Votación1, con la pregunta ¿Qué prefieres? Gato o perro. Si hay una votación diferente, es decir, Votación2, con la misma pregunta, se guarde la respuesta del usuario logueado. 
+<li>Automatización de respuestas en preguntas repetidas. Por ejemplo: tengo Votación1, con la pregunta ¿Qué prefieres? Gato o perro. Si hay una votación diferente, es decir, Votación2, con la misma pregunta, se guarde la respuesta del usuario logueado. </li>
 
-Implementar un sistema de valoración que califique la votación. </p>
+<li>Implementar un sistema de valoración que califique la votación. </li>
+
+</ul>
+</p>
