@@ -1,6 +1,6 @@
 # decide-part-rota-1
 
-* Grupo 2 - prueba
+* Grupo 2
 * Curso escolar: 2022/2023
 * Asignatura: Evolución y Gestión de la Configuración
 
