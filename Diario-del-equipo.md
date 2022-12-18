@@ -175,11 +175,11 @@ type: description
 
 Types of type:
 
-	fix: this commit patches a bug in your codebase
+	-fix: this commit patches a bug in your codebase
 
-	feat: this commit introduces a new feature to the codebase
+	-feat: this commit introduces a new feature to the codebase
 
-	test: this commit introduces new test for a funtionality in the codebase
+	-test: this commit introduces new test for a funtionality in the codebase
 
 description: An usuful an short summary  of the work done in the commit
 
