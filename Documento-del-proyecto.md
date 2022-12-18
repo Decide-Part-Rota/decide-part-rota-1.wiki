@@ -29,8 +29,8 @@ Evidencia: https://hdvirtual.us.es/discovirt/index.php/s/5AdsaZ8sbpDsj59
 
 Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
 -- | -- | -- | -- | -- | -- | --
-Borrego Caraballo, Francisco Javier | 70 | 37 | 1052 | 6 | 8 | Gráficas con resultados y métricas de una votación, interfaz de inicio para usuarios registrados.
-Estrada Ornedo, Rafael | 69 | 44 | 1252 | 8 | 10 | Crear y eliminar censo por atributos de usuario edad y género. 8 tests: 4 unitarios y 4 de selenium
+Borrego Caraballo, Francisco Javier | 70 | 37 | 1052 | 6 | 8 | Gráficas con resultados y métricas de una votación, interfaz de inicio para usuarios registrados. 6 tests en total: 5 unitarios y 1 con Selenium.
+Estrada Ornedo, Rafael | 69 | 44 | 1252 | 8 | 10 | Crear y eliminar censo por atributos de usuario edad y género. 8 tests: 4 unitarios y 4 de Selenium.
 Pérez Santacruz, José Luis | 72 | 22 | 1549 | 8 | 9 | Añadir y eliminar censo por atributos de estado civil y nacionalidad.
 Orozco Bernárdez-Zerpa, Francisco de Paula |75| 45 | 1323 | 9 | 11 | Atributo 'public' en votación, añadir y eliminar del censo de una votación publica al usuario logueado, traducción al español y realización de 4 pruebas de modelo y 5 de selenium de métodos y vistas implementadas.
 Soto Berenguer, Victor | 80 | 43 | 1740 | 8 | 11 | Interfaz de usuario de censo donde se puede añadir a un usuario a una votación, eliminar a un usuario de una votación, importar censo desde fichero csv, exportar censo a fichero csv, tests unitarios y de vista con selenium de estas funcionalidades, actualización del workflow con despliegue automático a DockerHub y workflow de pruebas para las ramas de desarrollo.
