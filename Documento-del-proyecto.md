@@ -56,8 +56,6 @@ de terceros</li>
 <li>
 <a href="https://github.com/Decide-Part-Rota/decide-part-rota-3.git">El grupo 3 encargado del módulo de autenticación ha implementado para nosotros los atributos de los usuarios edad, género, estado civil y nacionalidad con el fin de que nosotros lo podamos usar a la hora de filtrar a usuarios para añdir al censo.</a>: breve descripción de la integración</li>
 <li>
-<a href="https://github.com/nombredeusuariodegithub">Nombre-del-equipo</a>: breve descripción de la integración</li>
-</ul>
 <h2><a id="user-content-resumen-ejecutivo-800-palabras-aproximadamente" class="anchor" aria-hidden="true" href="https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto#resumen-ejecutivo-800-palabras-aproximadamente"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h2><h2>Resumen ejecutivo</h2>
 <p>En primer lugar, los profesores de la asignatura nos pidieron realizar un trabajo en grupo, de los que podíamos escoger tres opciones: desarrollar funcionalidades en Decide, trabajar sobre la plataforma de Innosoft, o un trabajo de investigación con FLARE. Nosotros como equipo de seis integrantes, escogimos realizar Decide.  
 
