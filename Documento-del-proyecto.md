@@ -79,12 +79,6 @@ sistema al completo. Si se han usado distintos entornos de desarrollo
 por parte de distintos miembros del grupo, también debe referenciarlo 
 aquí.</p>
 <h3><a id="user-content-ejercicio-de-propuesta-de-cambio" class="anchor" aria-hidden="true" href="https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto#ejercicio-de-propuesta-de-cambio"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3>Ejercicio de propuesta de cambio</h3>
-<p>Se presentará un ejercicio con una propuesta concreta de cambio en la
- que a partir de un cambio que se requiera, se expliquen paso por paso 
-(incluyendo comandos y uso de herramientas) lo que hay que hacer para 
-realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el 
-proceso de evolución y gestión de la configuración del proyecto.</p>
-<h3><a id="user-content-conclusiones-y-trabajo-futuro" class="anchor" aria-hidden="true" href="https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto#conclusiones-y-trabajo-futuro"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3>Conclusiones y trabajo futuro</h3>
 <p>Como grupo en una reunión que se llevó a cabo el día 19/11/2022, de la que se levantó acta en el documento “Diario de Equipo”, se tomó la decisión de realizar dos tareas o issues de parecido similar, ambas con la etiqueta de enchacement ya que son una funcionalidad. Estas dos tareas consisten en implementar dos funcionalidades que permita solamente al administrador añadir un grupo de personas que cumplan una condición a un censo. Para ello necesitamos que estos atributos existan (edad, estado civil, género y nacionalidad) y de eso se encarga el grupo de Autenticación (decide-part-rota-3). 
 
 Tal y como tenemos definido en nuestro proceso de gestión de incidencias tenemos que abrir una issue en el fork común a los tres grupos que conforman el part (decide-part-rota-main), pidiendo al grupo encargado del módulo de authentication que añada los atributos mencionados anteriormente. Esto se haría mediante la interfaz de GitHub, siguiendo la “plantilla de issues” que contiene lo siguiente: un título único en este caso “Rota1-002-Atributo sexo y año de nacimiento registro usuario” y “Rota1-003-Atributo estado civil y nacionalidad registro usuario” (ya que se decidió dividir en dos tareas), el tipo de issue y la prioridad, ambas especificadas en el apartado de labels, y una breve descripción de la issue según el tipo (enchacement, bug, question). 
@@ -98,3 +92,5 @@ Posteriormente se hará una pull request de estas ramas dedicadas que se mergear
 Una vez tengamos las funcionalidades ya implementadas en la rama develop de nuestro repositorio, realizaremos otra pull request de develop a main de nuestro fork. Luego otra pull request desde la master de nuestro repositorio a la develop del fork común (decide-part-rota-main), que deberá ser revisada por dos personas, una perteneciente al menos a uno de los otros grupos. 
 
 Cuando ya se tenga el producto final y sin fallos, se hará una pull request de la develop a la master del fork común. </p>
+<h3><a id="user-content-conclusiones-y-trabajo-futuro" class="anchor" aria-hidden="true" href="https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto#conclusiones-y-trabajo-futuro"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3>Conclusiones y trabajo futuro</h3>
+<p></p>
