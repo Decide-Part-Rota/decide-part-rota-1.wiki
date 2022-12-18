@@ -87,4 +87,4 @@ proceso de evolución y gestión de la configuración del proyecto.</p>
 <h3><a id="user-content-conclusiones-y-trabajo-futuro" class="anchor" aria-hidden="true" href="https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto#conclusiones-y-trabajo-futuro"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3>Conclusiones y trabajo futuro</h3>
 <p>Se enunciarán algunas conclusiones y se presentará un apartado sobre 
 las mejoras que se proponen para el futuro (curso siguiente) y que no 
-han sido desarrolladas en el sistema que se entrega</p>Apartados del documento
+han sido desarrolladas en el sistema que se entrega</p>
