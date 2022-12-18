@@ -31,7 +31,7 @@ Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
 Borrego Caraballo, Francisco Javier | HH | 1052 | 37 | ZZ | II | Descripción breve
 Estrada Ornedo, Rafael | HH | 1252 | 44 | ZZ | II | Descripción breve
 Pérez Santacruz, José Luis | HH | 22 | 1549 | ZZ | II | Descripción breve
-Orozco Bernárdez-Zerpa, Francisco de Paula || 45 | 1323 | 9 | 11 | Atributo 'public' en votación, añadir y eliminar del censo de una votación publica al usuario logueado, traducción al español y realización de 4 pruebas de modelo y 5 de selenium de métodos y vistas implementadas.
+Orozco Bernárdez-Zerpa, Francisco de Paula |80| 45 | 1323 | 9 | 11 | Atributo 'public' en votación, añadir y eliminar del censo de una votación publica al usuario logueado, traducción al español y realización de 4 pruebas de modelo y 5 de selenium de métodos y vistas implementadas.
 Soto Berenguer, Victor | HH | 43 | 1740 | 8 | 11 | Descripción breve
 TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve
 
