@@ -29,7 +29,7 @@ Evidencia: https://hdvirtual.us.es/discovirt/index.php/s/5AdsaZ8sbpDsj59
 
 Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
 -- | -- | -- | -- | -- | -- | --
-Borrego Caraballo, Francisco Javier | 70 | 37 | 1052 | 6 | 8 | Descripción breve
+Borrego Caraballo, Francisco Javier | 70 | 37 | 1052 | 6 | 8 | Gráficas con resultados y métricas de una votación, interfaz de inicio para usuarios registrados.
 Estrada Ornedo, Rafael | 69 | 44 | 1252 | 8 | 10 | Crear y eliminar censo por atributos de usuario edad y género
 Pérez Santacruz, José Luis | 72 | 22 | 1549 | 8 | 9 | Añadir y eliminar censo por atributos de estado civil y nacionalidad 
 Orozco Bernárdez-Zerpa, Francisco de Paula |75| 45 | 1323 | 9 | 11 | Atributo 'public' en votación, añadir y eliminar del censo de una votación publica al usuario logueado, traducción al español y realización de 4 pruebas de modelo y 5 de selenium de métodos y vistas implementadas.
