@@ -54,7 +54,7 @@ de terceros</li>
 <li>
 <a href="https://github.com/Decide-Part-Rota/decide-part-rota-2.git">dicide-part-rota-2</a>: se ha implementado un atributo 'public' que indica si una votación es pública o no, para poder integrarlo con su sistema de votación mediante bots. Este cambio se ha hecho en el módulo de Voting. Además hemos implementado dos métodos de añadir y quitar del censo de la votación pública seleccionada al usuario que está logueado. Esta modificación se ha hecho en el módulo de Census (los métodos son add_user y delete_user_fronm_census).</li>
 <li>
-<a href="https://github.com/nombredeusuariodegithub">Nombre-del-equipo</a>: breve descripción de la integración</li>
+<a href="https://github.com/Decide-Part-Rota/decide-part-rota-3.git">El grupo 3 encargado del módulo de autenticación ha implementado para nosotros los atributos de los usuarios edad, género, estado civil y nacionalidad con el fin de que nosotros lo podamos usar a la hora de filtrar a usuarios para añdir al censo.</a>: breve descripción de la integración</li>
 <li>
 <a href="https://github.com/nombredeusuariodegithub">Nombre-del-equipo</a>: breve descripción de la integración</li>
 </ul>
