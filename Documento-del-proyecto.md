@@ -72,12 +72,16 @@ con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que
 cambio en producción. Los detalles de cómo hacer el cambio vendrán en el
  apartado correspondiente.</p>
 <h3><a id="user-content-entorno-de-desarrollo-800-palabras-aproximadamente" class="anchor" aria-hidden="true" href="https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto#entorno-de-desarrollo-800-palabras-aproximadamente"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3>Entorno de desarrollo (800 palabras aproximadamente)</h3>
-<p>Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles 
-son las versiones usadas y qué pasos hay que seguir para instalar tanto 
-su sistema como los subsistemas relacionados para hacer funcionar el 
-sistema al completo. Si se han usado distintos entornos de desarrollo 
-por parte de distintos miembros del grupo, también debe referenciarlo 
-aquí.</p>
+<p>Todos los miembros del equipo han trabajado en Visual Studio Code en este proyecto.
+Para hacer uso de la aplicación solo hay que clonar el repositorio con git clone. Después se deben instalar los requerimientos que están en el fichero requirements.txt con pip install -r requirements.txt. POsteriormente puede crear una base de datos postgres con sudo su - postgres, crear un usuario psql -c "create user decide with password 'decide'" y después crear una base de datos con psql -c "create database decide owner decide". Una vez creada la base de datos podemos modificar el archivo local_settings.py con los datos de esta base de datos recién creada. Finalmente, situarse al nivel de manage.py. Una vez ahí podemos hacer python manage.py runserver para lanzar la aplicación. UNa vez lanzada podemos acceder a ella desde localhost:8000</p>
+<p>Si se quiere ejecutar con docker se tiene dos opciones:
+<ul>
+<li>Situarse en la carpeta docker proyecto y ejecutar docker compose up. Una vez se terminen de crear las imágenes y lanzar los contenedores, podremos acceder desde localhost:8000. En caso de que se quiera entrar dentro del contenedor activo, se puede realizar mediante docker exec -it nombrecontenedor /bin/bash.
+<li>Descargarse las tres imágenes docker que están subidas al repositorio remoto de <a href="https://hub.docker.com/repository/docker/decidepartrota/decide_part_rota">DockerHub</a> con docker pull decidepartrota/decide_part_rota y cambiando el tag a decide_web, decide_nginx y decide_postgres y ejecutarlas mediante docker run.</ul>
+</p>
+<p>
+También se puede ejecutar con Vagrant situándose dentro de la carpeta Vagrant y ejecutando vagrant up. Una vez arrancada la máquina virtual, podemos acceder a la aplicación desde localhost:8080. También podemos acceder al interior de la máquina virtual mediante vagrant ssh, donde nos encontraremos la carpte decide con el código en su interior. Una vez se quiera parar la máquina virtual se debe realizar vagrant halt, y si se quiere destruir vagrant destroy (siempre que esté completamente apagada).
+</p>
 <h3><a id="user-content-ejercicio-de-propuesta-de-cambio" class="anchor" aria-hidden="true" href="https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto#ejercicio-de-propuesta-de-cambio"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3>Ejercicio de propuesta de cambio</h3>
 <p>Como grupo en una reunión que se llevó a cabo el día 19/11/2022, de la que se levantó acta en el documento “Diario de Equipo”, se tomó la decisión de realizar dos tareas o issues de parecido similar, ambas con la etiqueta de enchacement ya que son una funcionalidad. Estas dos tareas consisten en implementar dos funcionalidades que permita solamente al administrador añadir un grupo de personas que cumplan una condición a un censo. Para ello necesitamos que estos atributos existan (edad, estado civil, género y nacionalidad) y de eso se encarga el grupo de Autenticación (decide-part-rota-3). 
 
