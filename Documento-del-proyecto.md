@@ -28,7 +28,7 @@
 
 Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
 -- | -- | -- | -- | -- | -- | --
-Borrego Caraballo, Francisco Javier | HH | 1052 | 37 | ZZ | II | Descripción breve
+Borrego Caraballo, Francisco Javier | 68 | 1052 | 37 | 6 | 8 | Descripción breve
 Estrada Ornedo, Rafael | 69 | 1252 | 44 | ZZ | II | Descripción breve
 Pérez Santacruz, José Luis | HH | 22 | 1549 | ZZ | II | Descripción breve
 Orozco Bernárdez-Zerpa, Francisco de Paula |75| 45 | 1323 | 9 | 11 | Atributo 'public' en votación, añadir y eliminar del censo de una votación publica al usuario logueado, traducción al español y realización de 4 pruebas de modelo y 5 de selenium de métodos y vistas implementadas.
@@ -51,7 +51,7 @@ de terceros</li>
 <p>Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:</p>
 <ul>
 <li>
-<a href="https://github.com/Decide-Part-Rota/decide-part-rota-2.git">decide-part-rota-2</a>: se ha implementado un atributo 'public' que indica si una votación es pública o no, para poder integrarlo con su sistema de votación mediante bots. Este cambio se ha hecho en el módulo de Voting.</li>
+<a href="https://github.com/Decide-Part-Rota/decide-part-rota-2.git">dicide-part-rota-2</a>: se ha implementado un atributo 'public' que indica si una votación es pública o no, para poder integrarlo con su sistema de votación mediante bots. Este cambio se ha hecho en el módulo de Voting.</li>
 <li>
 <a href="https://github.com/nombredeusuariodegithub">Nombre-del-equipo</a>: breve descripción de la integración</li>
 <li>
