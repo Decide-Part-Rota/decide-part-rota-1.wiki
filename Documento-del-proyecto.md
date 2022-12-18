@@ -141,4 +141,18 @@ Una vez tengamos las funcionalidades ya implementadas en la rama develop de nues
 
 Cuando ya se tenga el producto final y sin fallos, se hará una pull request de la develop a la master del fork común. </p>
 <h3><a id="user-content-conclusiones-y-trabajo-futuro" class="anchor" aria-hidden="true" href="https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto#conclusiones-y-trabajo-futuro"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3>Conclusiones y trabajo futuro</h3>
-<p></p>
+<p>Hemos concluido que es igual de importante definir una correcta gestión de la integración entre los diferentes grupos, que realizar la funcionalidad en sí. Con el establecimiento de un modelo sobre el que sepamos trabajar y sea efectivo, evitaremos muchísimos errores y conflictos.  
+
+Es imprescindible establecer una buena estrategia de ramificación. Esto es un punto crítico, ya que no sólo podemos hacer que fracase nuestro proyecto, sino que podemos fastidiar al resto de grupos de part, por una mala integración. 
+
+Igual de importante es establecer una plantilla de pull request debido a que la ausencia de esta sería todo un gran descontrol que podría retrasar el proyecto en gran medida, además de que facilita mucho la revisión por pares de las pull request. Esto no serviría de nada si no tuviésemos una buena plantilla de commits, ya que estos indican que es lo que se ha cambiado en cada push. 
+
+Todo lo anterior, junto con una buena gestión del código fuentes (mediante GitHub), una buena gestión de equipo y un buen proceso de gestión del despliegue, es imprescindible para una buena evolución de y gestión de la configuración. 
+
+Propuestas para el año que viene: 
+
+Añadir una barra de navegación para el módulo de censo, para poder acceder a las funcionalidades implementadas sin necesidad de escribir en la URL. 
+
+Automatización de respuestas en preguntas repetidas. Por ejemplo: tengo Votación1, con la pregunta ¿Qué prefieres? Gato o perro. Si hay una votación diferente, es decir, Votación2, con la misma pregunta, se guarde la respuesta del usuario logueado. 
+
+Implementar un sistema de valoración que califique la votación. </p>
