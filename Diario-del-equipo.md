@@ -46,6 +46,8 @@ decide-part-rota-1 
 
 * Acordado 2022-01-05: Acordada estrategia de ramificación y forks. 
 
+***
+
 **Acta 2022-02** 
 
 **Fecha de reunión:** 19/11/2022 
@@ -78,6 +80,10 @@ decide-part-rota-1 
 
 * Acuerdo 2022-02-05: acordado método de trabajo sobre ramas. 
 
+
+***
+
+
 **Acta 2022-03**
 
 **Fecha de reunión:** 24/11/2022 
@@ -104,8 +110,11 @@ decide-part-rota-1 
 
 * Acuerdo 2022-03-03: despliegue de la aplicación 
 
- 
-**Acta 2022-04 **
+
+***
+
+
+**Acta 2022-04**
 
 **Fecha de reunión:** 17/12/2022 
 
@@ -121,8 +130,10 @@ decide-part-rota-1 
 
 * Acuerdo 2022-04-01: consulta sobre fallo por una dependencia de autenticación. 
 
+
+***
  
-**Acta 2022-05 **
+**Acta 2022-05**
 
 * Fecha de reunión: 18/12/2022 
 
@@ -149,44 +160,31 @@ Resumen de total de reuniones empleadas en el equipo 
 
     Total de tiempo empleado en reuniones presenciales: 0 
 
-    Total de tiempo empleado en reuniones virtuales: 10 horas 
+    Total de tiempo empleado en reuniones virtuales: 17 horas 
 
  
 ## Plantilla de Commits 
 
 La plantilla de Commits acordada por los tres equipos de decide-part-rota es la siguiente:
-`<type>: <description>
-
-[optional body]
-
-(Important this is template to be erase before you do a commit. DO NOT FORGET TO ERASE ALL THE INFO IN THIS TEMPLATE!)
-Types of <type>:
-	fix: this commit patches a bug in your codebase
-	feat: this commit introduces a new feature to the codebase
-	test: this commit introduces new test for a funtionality in the codebase
-
-<description> An usuful an short summary  of the work done in the commit
-<body> A more in depth description of the new functionality (optional)`
 
  
 
-Procedimiento de Registro de Issues 
+## Procedimiento de Registro de Issues
+ 
+
+## Procedimiento de Pull Requests 
 
  
 
-Procedimiento de Pull Requests 
+## Estrategia de ramificación y forks 
 
  
 
-Estrategia de ramificación y forks 
-
- 
-
-Tareas e Incidencias 
+## Tareas e Incidencias 
 
 Las tareas están definidas por medio de las Issues. 
 
--Rota1-001-Interfaz de censo con email (Víctor Soto Berenguer): Esta tarea incluye crear una interfaz de usuario para el censo, es decir, poder añadir un usuario a una votación concreta a través de una GUI. Además, se añadirá al usuario a la votación a través de su correo electrónico, en lugar de por id. Para ello, los usuarios deben poder registrarse con correo electrónico. 
+- Rota1-001-Interfaz de censo con email (Víctor Soto Berenguer): Esta tarea incluye crear una interfaz de usuario para el censo, es decir, poder añadir un usuario a una votación concreta a través de una GUI. Además, se añadirá al usuario a la votación a través de su correo electrónico, en lugar de por id. Para ello, los usuarios deben poder registrarse con correo electrónico. 
 
 - Rota1-002-Grupos en censo para filtrado y agrupado por edad y género (Rafael Estrada Ornedo): Esta tarea se basa en la creación de distintos filtros y agrupaciones los cuales deben complementar la funcionalidad de Censo que se encuentra actualmente creada en el proyecto Decide. Para que dicha tarea sea llevada a cabo al 100% es necesario que se añadan los nuevos campos Edad y Género en el registro de usuarios. Para ello se ha creado una incidencia en el fork común llamada Rota1-002- Atributo sexo y año de nacimiento usuario registrado dirigida al grupo encargado del módulo de autenticación. 
 
@@ -242,13 +240,13 @@ Las tareas están definidas por medio de las Issues. 
 
 - Rota1-028 Test de borrado de usuarios del censo (Estado Civil y Nacionalidad) -(José Luis Pérez Santacruz) Se realizan los test tanto unitarios como de vistas (selenium) de la funcionalidad de borrar usuarios al censo por estado civil y por nacionalidad. 
 
--Rota1-029-Tests de creación de censos por atributos de edad y género de usuarios (Rafael Estrada Ornedo): Implementar tests para esta funcionalidad ya que faltaban. Los test son unitarios y de Selenium. 
+- Rota1-029-Tests de creación de censos por atributos de edad y género de usuarios (Rafael Estrada Ornedo): Implementar tests para esta funcionalidad ya que faltaban. Los test son unitarios y de Selenium. 
 
 - Rota1-030- Tests de vista de agregado y eliminado de censo (Victor Soto Berenguer): Implementación de tests de agregado y borrado de censo usando Selenium. 
 
-	- Rota1-031-Tests de vista de importación y exportación de censo (Víctor Soto Berenguer): Implementación de tests de importación y exportación de censo con ficheros csv usando Selenium. 
+- Rota1-031-Tests de vista de importación y exportación de censo (Víctor Soto Berenguer): Implementación de tests de importación y exportación de censo con ficheros csv usando Selenium. 
 
- 	- Rota1-032 Crear censos de votaciones públicas (Francisco de Paula Orozco Bernárdez-Zerpa): Implementación de una nueva funcionalidad que te permite añadir al usuario logueado al censo de una votación pública en la que no participa. 
+ - Rota1-032 Crear censos de votaciones públicas (Francisco de Paula Orozco Bernárdez-Zerpa): Implementación de una nueva funcionalidad que te permite añadir al usuario logueado al censo de una votación pública en la que no participa. 
 
 -  Rota1-033-Test de pintado de gráficas y estudio de datos (Francisco Javier Borrego Caraballo): Implementación de tests para pintado de gráficas y estudio de datos. 
 
@@ -268,13 +266,13 @@ Las tareas están definidas por medio de las Issues. 
 
 - Rota1-040 Botón para vista de votaciones públicas (Francisco Javier Borrego Caraballo): Crear un acceso a la vista "/voting/listadoVotaciones", para que así el usuario puede acceder a las votaciones públicas en las que participa para darse de alta o baja. 
 
-- Rota1-041 Traducción de la interfaz de usuario logueado al español (Francisco de Paula Orozco Bernárdez-Zerpa): Realizar traducción de la vista de interfaz de usuario logueado. 
+- Rota1-041 Traducción de la interfaz de usuario logueado al español (Francisco de Paula Orozco Bernárdez-Zerpa): Realizar traducción de la vista de interfaz de usuario logueado. 
 
-- Rota1-042-Correción test census y visualizer (Francisco de Paula Orozco Bernárdez-Zerpa): solución de error al ejecutarse el build en los tests. 
+- Rota1-042-Correción test census y visualizer (Francisco de Paula Orozco Bernárdez-Zerpa): solución de error al ejecutarse el build en los tests. 
 
-- Rota1-043-Traducción de vistas de gráficas al español y algunas vistas (Francisco de Paula Orozco Bernárdez-Zerpa): traducir la interfaz de usuario al español. 
+- Rota1-043-Traducción de vistas de gráficas al español y algunas vistas (Francisco de Paula Orozco Bernárdez-Zerpa): traducir la interfaz de usuario al español. 
 
-- Rota1-044 Test de traducción de español a inglés (Francisco de Paula Orozco Bernárdez-Zerpa): implementación de un test que traduce la vista "voting/listadoVotaciones" del español, al inglés. 
+- Rota1-044 Test de traducción de español a inglés (Francisco de Paula Orozco Bernárdez-Zerpa): implementación de un test que traduce la vista "voting/listadoVotaciones" del español, al inglés. 
 
 - Rota1-045-Subir cambios a main desde develop (Rafael Estrada Ornedo). 
 
