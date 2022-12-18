@@ -145,6 +145,8 @@ decide-part-rota-1 
 
 * Rafael Estrada Ornedo 
 
+* José Luis Pérez Santacruz
+
 **Acuerdos tomados:**
 
 * Acuerdo 2022-05-01: pasar todos los cambios ya completos y funcionales al fork principal. 
@@ -160,8 +162,6 @@ decide-part-rota-1 
 * Víctor Soto Berenguer 
 
 * Francisco de Paula Orozco Bernárdez-Zerpa 
-
-* Rafael Estrada Ornedo
 
 * Miembros del grupo decide-part-rota-3: José Manuel Martín Luque y Alfonso Cadenas Morales
 
