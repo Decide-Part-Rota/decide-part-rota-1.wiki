@@ -167,17 +167,140 @@ Resumen de total de reuniones empleadas en el equipo 
 
 La plantilla de Commits acordada por los tres equipos de decide-part-rota es la siguiente:
 
+<type>: <description>
+
+[optional body]
+
+(Important this is template to be erase before you do a commit. DO NOT FORGET TO ERASE ALL THE INFO IN THIS TEMPLATE!)
+
+Types of <type>:
+
+	fix: this commit patches a bug in your codebase
+
+	feat: this commit introduces a new feature to the codebase
+
+	test: this commit introduces new test for a funtionality in the codebase
+
+<description> An usuful an short summary  of the work done in the commit
+
+<body> A more in depth description of the new functionality (optional)
  
 
 ## Procedimiento de Registro de Issues
- 
+
+Titulo 
+
+	[RotaX-YYY-Funcionalidad]
+
+	[RotaX-YYY]==>(Id)
+
+	Siendo X el numero del grupo al que pertenece la Issue, YYY es un número individual asignado para la issue y "Funcionalidad" el titulo de la issue en si el cual debe ser descriptivo.
+
+Labels Tipo
+
+	-Bug: Para reportar algún fallo dentro de la aplicación
+
+	-Question: Para preguntar por alguan dudad del funcionamiento de alguna funcionalidad
+
+	-Enhancement: Para solictar el desarrollo de una nueva funcionalidad.
+
+Labels Prioridad
+
+	-Urgent: Realizar la tarea lo más rápido posible dentro de un margen de 24 horas  
+
+	-Medium: Realizar la tarea dentro de un margen de 3 días
+
+	-Low: Realizar la tarea dentro de un margen 5 días.
+
+Descripción según el tipo de Label
+
+	-Bug
+		-Información sobre el entorno de la configuración 
+
+		-Cual es el error?
+
+		-Cuales son los pasos para replicar dicho error?
+
+ 		-Posibles soluciones aplicar (opcional)
+
+	-Question
+
+		-Contexto de la pregunta
+
+		-Enunciado de la pregunta
+
+	-Enhancement
+
+		-Descripción de la nueva funcionalidad
+
+		-Módulo a los que afecta
+
+		-Indicación de los cambios a introducir en los otros modulos 
 
 ## Procedimiento de Pull Requests 
+Plantilla para las PR al fork principal
+	
+	Id
 
+	-RotaX-ZZZ Siendo X el numero del grupo al que pertenece la PR y ZZZ el número individual asigando a la pr
+	
+	Descripción
+
+	-Descripción de la funcionalidad implementada
+	
+	Resumen
+
+	-Línea de ejcución de los cambios introducidos
+
+	-Enumerar impacto en otros módulos, cuando sea posible y estimable 
+	
+	Cambios
+
+	-Listado de los cambios introducidos
+	
+	Notas(Opcional)
+
+	-Notas Adicionales
  
 
 ## Estrategia de ramificación y forks 
-wfqfwf
+
+Fork Principal (Proyecto Común)
+
+-main/master: 
+
+	Descripción: Rama principal del proyecto común sobre la que se despliega la aplicación
+
+-develop:
+
+	Descripción: Rama principal de desarrollo del proyecto
+	Donde hacen PR: Hacen pr a la rama develop del Fork Principal
+
+-hotfix:
+
+	Nombre de la Rama: hotfix-[RotaX-ZZZ] (Id de la Pr)
+
+Nota para aceptar los merges que venga desde las ramas main de los particulares a la develop del principal la pr debe de haber sido verificada por parte de un responsable de los otros grupos. Asi mismo para mergear de esta rama a master se debe verificar que la aplicación funciona correctamente por parte de todos los responsables de los grupos, en caso de no ser asi se debe de abrir uan rama tipo hotfix para arreglarlo.
+
+Fork Particulares
+
+-main/master:
+
+	Descripción: La rama principal del proyecto sobre la que se despliega la aplicación
+	Donde hacen PR: Hacen pr a la rama develop del Fork Principal
+
+-develop:
+
+	Descripción: La rama principal de desarrollo del proyecto
+	Donde hacen PR: Esta ramas hacen pr a la rama de main/master del fork particular
+
+-Features
+
+	-Nombre de la Rama: El nombre de la rama deberá seguir la pauta del Id de la Issue, es decir [RotaX-YYY]
+	-Descripción: Ramas designadas para el desarrollo de las distintas funcionalidades
+	-Donde Hacen PR: Estas ramas hacen pr a la rama develop del fork particular 
+
+Nota para aceptar el Merge de una rama feature a la rama develop debe de haber sido revisada a conciencia por porte de otro miembro del mismo grupo. A su vez para mergear la rama develop a la main todo el grupo debe indicar que está de acuerdo con el incremento creado.
  
 
 ## Tareas e Incidencias 
