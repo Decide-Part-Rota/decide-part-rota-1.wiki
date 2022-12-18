@@ -126,11 +126,41 @@ Los cambios que se han desarrollado son: 
 
 Se han creado a su vez tests de modelos (aquellos que comprueban el correcto funcionamiento de las clases), unitarios y de selenium para la mayoría de las funcionalidades. </p>
 <h3><a id="user-content-visión-global-del-proceso-de-desarrollo-1500-palabras-aproximadamente" class="anchor" aria-hidden="true" href="https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto#visión-global-del-proceso-de-desarrollo-1500-palabras-aproximadamente"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3>Visión global del proceso de desarrollo (1.500 palabras aproximadamente)</h3>
-<p>Debe dar una visión general del proceso que ha seguido enlazándolo 
-con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que
- se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese 
-cambio en producción. Los detalles de cómo hacer el cambio vendrán en el
- apartado correspondiente.</p>
+<p>Debido a que nuestro grupo Rota está compuesto por 3 subgrupos, siendo el mayor grupo registrado hasta la fecha para gran parte de los alumnos de este grupo, hemos intentado ser lo más cuidadosos posibles a la hora de planificar el proceso de desarrollo del proyecto. 
+
+Para comenzar, tenemos que destacar la herramienta GitHub, que ha sido el sistema de control de versiones sobre el cual hemos podido construir la Organización ROTA. Esta se ha subdividido en 1 Repositorio Principal y 3 Repositorios “secundarios” que corresponden a cada uno de los grupos asociados a Rota. En cada subgrupo disponemos de varias ramas:  
+
+-Rama master: corresponde a una versión funcional del producto capaz de ser integrada con el repositorio principal sin presentar ningún error (a priori). 
+
+-Rama develop: corresponde con una versión previa a la versión funcional en la cual se crean tareas a partir de la misma y se van integrando los cambios gracias a las pull request desde cada rama de tarea en particular las cuales son revisadas al menos por otra persona del grupo. 
+
+-Ramas de tareas: como ya se ha introducido anteriormente, cada rama de tarea de crea a partir de develop y una vez terminada se integra el cambio hacia develop. 
+
+La información más detallada acerca de la gestión de ramas se encuentra dentro del diario del equipo, en la estrategia de ramificación. 
+
+Además de dicha estrategia, el grupo Rota definió ciertas directrices a seguir con respecto a ciertos procesos necesarios para el proceso de desarrollo, en concreto: 
+
+-Plantilla de Commits: Seguimos una estructura común para todos los commits dentro de nuestro proyecto, de esta forma podremos identificar cualquier conflicto de código de una forma más rapida y sencilla. 
+
+-Plantilla de Issues: Seguimos una estructura común para todas las issues registradas en Github, de esta forma, la gestión interna de las tareas de cada grupo es mucho más organizada. 
+
+-Plantilla de Pull Requests. Seguimos una estructura común para todas las pull requests registradas en Github, de esta forma, cualquier integración de cambios sobre otra rama es registrada al detalle. 
+
+Para más información relacionada con estas plantillas puede consultar el diario del equipo. 
+
+Por otra parte, cada push a cualquiera de las ramas ha sido testeado automáticamente, esto ha sido gracias a Github Actions, con el cual hemos podido definir un workflow que ejecute test y realiza un análisis estático de código con Codacy. Todas estas comprobaciones realizadas, junto con las revisiones por pares en cada pull request, ha sido de gran ayuda en el proceso de desarrollo ya que hemos podido ir viendo cómo todo se ejecutaba correctamente. 
+
+Si nos adentramos en el desarrollo de código en sí, la herramienta utilizada por cada uno de nuestros integrantes ha sido Visual Studio Code. No tenemos ninguna queja respecto a ella y, como ya podréis saber, es de las mejores herramientas con las que contamos actualmente para producir y gestionar nuestro código fuente. 
+
+Además de las herramientas mencionadas anteriormente, queda un tema importante por abordar. Además de realizar los distintos procesos mencionados anteriormente en Github, gracias a las herramientas Discord y Whatsapp, hemos podido disfrutar de una comunicación satisfactoria entre los distintos integrantes de cada subgrupo de Rota.  
+
+En caso de que quisiésemos realizar una tarea que implicase el trabajo de compañeros de diferentes subgrupos, hemos utilizado tanto las herramientas Whatsapp y Discord para una comunicación más informal entre nosotros, como la herramienta Github, la cual hemos comentado anteriormente y nos aporta grandes características para realizar una gestión del proceso de desarrollo de cualquier tarea. 
+
+Un ejemplo de cambio sería cuando nuestro equipo, Rota-1, quería implementar una funcionalidad que agrupase mediante ciertos atributos la adición de usuarios al censo de una votación. Entonces, nuestro grupo se puso en contacto con el grupo de Autenticación (Rota-2) para que, en una de las tareas que tenían pensadas realizar solo para su grupo, añadiese algunos cambios que nos servirían para realizar la tarea. Para dicha comunicación utilizamos tanto la herramienta de WhatsApp como Discord.  
+
+Una vez acordada cómo sería la tarea, y establecidos (de forma hablada) los tiempos para su realización, procedimos a detallarlos en la herramienta Github. Todo este proceso está explicado en su sección correspondiente (Ejercicio de Propuesta de Cambio). 
+
+Una vez realizados la tarea por parte del grupo de Autenticación (Rota-2), se subieron los cambios al repositorio principal. También, cuando nuestro subgrupo realizó la tarea asignada (se realizó sin los atributos del grupo de autenticación, pero dejándolo todo preparado para cuando se integrasen los cambios) procedió a integrar los cambios al repositorio principal. Una vez todo estaba en la Rama Develop, se creó una rama hotfix para solucionar pequeños problemas y posteriormente se integraron con develop. A falta de incluir el resto de tareas en la rama develop del repositorio principal, tendríamos este cambio en producción. </p>
 <h3><a id="user-content-entorno-de-desarrollo-800-palabras-aproximadamente" class="anchor" aria-hidden="true" href="https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto#entorno-de-desarrollo-800-palabras-aproximadamente"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3>Entorno de desarrollo (800 palabras aproximadamente)</h3>
 <p>Todos los miembros del equipo han trabajado en Visual Studio Code en este proyecto.
 Para hacer uso de la aplicación solo hay que clonar el repositorio con git clone. Después se deben instalar los requerimientos que están en el fichero requirements.txt con pip install -r requirements.txt. POsteriormente puede crear una base de datos postgres con sudo su - postgres, crear un usuario psql -c "create user decide with password 'decide'" y después crear una base de datos con psql -c "create database decide owner decide". Una vez creada la base de datos podemos modificar el archivo local_settings.py con los datos de esta base de datos recién creada. Finalmente, situarse al nivel de manage.py. Una vez ahí podemos hacer python manage.py runserver para lanzar la aplicación. UNa vez lanzada podemos acceder a ella desde localhost:8000</p>
