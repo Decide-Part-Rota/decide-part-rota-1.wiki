@@ -25,6 +25,7 @@
 <h3><a id="user-content-indicadores-del-proyecto" class="anchor" aria-hidden="true" href="https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto#indicadores-del-proyecto"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3>Indicadores del proyecto</h3>
 <p>(<em>debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces</em>)</p>
 
+Evidencia: https://hdvirtual.us.es/discovirt/index.php/s/5AdsaZ8sbpDsj59
 
 Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
 -- | -- | -- | -- | -- | -- | --
