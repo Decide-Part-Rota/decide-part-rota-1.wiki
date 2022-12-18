@@ -11,213 +11,133 @@ decide-part-rota-1 
 * José Luis Pérez Santacruz,	 
 * Víctor Soto Berenguer, 
 * Francisco Javier Borrego Caraballo, 
+* Francisco de Paula Orozco Bernárdez-Zerpa
+
+***
+
+## Actas de Reuniones 
+**Acta 2022-01**
+
+**Fecha de reunión:** 18/11/2022 
+
+**Tipo de reunión:** reunión general de los 3 equipos 
+
+**Asistentes:** 
+
+* Víctor Soto Berenguer 
+
+* José Luis Pérez Santacruz 
+
+* Artemio Rodríguez Asensio 
+
+* Miembros de decide-part-rota-2: Pablo José Robledo Campa 
+
+* Miembros de decide-part-rota-3: Alfonso Cadenas Morales y Abraham Cobelo Galindo 
+
+**Acuerdos tomados:** 
+
+* Acuerdo 2022-01-01: Acordada plantilla de Commits para usar. 
+
+* Acuerdo 2022-01-02: Acordado procedimiento de registro de issues. 
+
+* Acordado 2022-01-03: Acordado procedimiento de Pull Requests. 
+
+* Acordado 2022-01-04: Acordado procedimiento de gestión de incidencias. 
+
+* Acordado 2022-01-05: Acordada estrategia de ramificación y forks. 
+
+**Acta 2022-02** 
+
+**Fecha de reunión:** 19/11/2022 
+
+**Asistentes:**  
+
+* Rafael Estrada Ornedo 
+
+* Víctor Soto Berenguer 
+
+* Artemio Rodríguez Asensio 
+
+* Francisco Javier Borrego Caraballo 
+
+* José Luis Pérez Santacruz 
+
 * Francisco de Paula Orozco Bernárdez-Zerpa 
-
- 
-
-Control de Versiones 
-
-Fecha 
-	
-
-Versión 
-	
-
-Descripción 
-
-23/11/2022 
-	
-
-1.0 
-	
-
-Versión inicial 
-
-18/12/2022 
-	
-
-1.1  
-	
-
-Finalización del documento 
-
-  
-	
-
-  
-	
-
-  
-
-  
-	
-
-  
-	
-
- 
-
- 
-
-  
-
-ÍNDICE 
-
-​​ 
-
-​ 
-
-​ 
-
-​ 
-
-​ 
-
-​ 
-
-​ 
-
-​ 
-
-​ 
-
-​ 
-
-​ 
-
-​​ 
-
- 
-
-  
-
-Actas de Reuniones 
-
-Acta 2022-01 
-
-    Fecha de reunión: 18/11/2022 
-
-    Tipo de reunión: reunión general de los 3 equipos 
-
-    Asistentes:  
-
-    Víctor Soto Berenguer 
-
-    José Luis Pérez Santacruz 
-
-    Artemio Rodríguez Asensio 
-
-    Miembros de decide-part-rota-2: Pablo José Robledo Campa 
-
-    Miembros de decide-part-rota-3: Alfonso Cadenas Morales y Abraham Cobelo Galindo 
-
-    Acuerdos tomados: 
-
-    Acuerdo 2022-01-01: Acordada plantilla de Commits para usar. 
-
-    Acuerdo 2022-01-02: Acordado procedimiento de registro de issues. 
-
-    Acordado 2022-01-03: Acordado procedimiento de Pull Requests. 
-
-    Acordado 2022-01-04: Acordado procedimiento de gestión de incidencias. 
-
-    Acordado 2022-01-05: Acordada estrategia de ramificación y forks. 
-
-Acta 2022-02 
-
-    Fecha de reunión: 19/11/2022 
-
-    Asistentes:  
-
-    Rafael Estrada Ornedo 
-
-    Víctor Soto Berenguer 
-
-    Artemio Rodríguez Asensio 
-
-    Francisco Javier Borrego Caraballo 
-
-    José Luis Pérez Santacruz 
-
-    Francisco de Paula Orozco Bernárdez-Zerpa 
 
     En la segunda parte de la reunión se unieron los miembros de decide-part-rota-3 Alfonso Cadenas Morales y Abraham Cobelo Galindo para la resolución de algunas dudas 
 
-    Acuerdos tomados: 
+**Acuerdos tomados:** 
 
-    Acuerdo 2022-02-01: redacción de incidencias del módulo de censo que afecta al módulo de autenticación. 
+* Acuerdo 2022-02-01: redacción de incidencias del módulo de censo que afecta al módulo de autenticación. 
 
-    Acuerdo 2022-02-02: redacción de incidencias del módulo de traducciones, que se ve afectado por el módulo de cabina de votación. 
+* Acuerdo 2022-02-02: redacción de incidencias del módulo de traducciones, que se ve afectado por el módulo de cabina de votación. 
 
-    Acuerdo 2022-02-03: redacción de incidencia sobre la interfaz de usuarios registrados. 
+* Acuerdo 2022-02-03: redacción de incidencia sobre la interfaz de usuarios registrados. 
 
-    Acuerdo 2022-02-04: redacción de incidencia sobre el módulo de votación, que afecta al módulo de cabina de votación. 
+* Acuerdo 2022-02-04: redacción de incidencia sobre el módulo de votación, que afecta al módulo de cabina de votación. 
 
-    Acuerdo 2022-02-05: acordado método de trabajo sobre ramas. 
+* Acuerdo 2022-02-05: acordado método de trabajo sobre ramas. 
 
-Acta 2022-03 
+**Acta 2022-03**
 
-    Fecha de reunión: 24/11/2022 
+**Fecha de reunión:** 24/11/2022 
 
-    Asistentes:  
+**Asistentes:**  
 
-    Víctor Soto Berenguer 
+* Víctor Soto Berenguer 
 
-    Rafael Estrada Ornedo 
+* Rafael Estrada Ornedo 
 
-    Artemio Rodríguez Asensio 
+* Artemio Rodríguez Asensio 
 
-    Francisco Javier Borrego Caraballo 
+* Francisco Javier Borrego Caraballo 
 
-    José Luis Pérez Santacruz 
+* José Luis Pérez Santacruz 
 
-    Francisco de Paula Orozco Bernárdez-Zerpa 
+* Francisco de Paula Orozco Bernárdez-Zerpa 
 
-    Acuerdos tomados: 
+**Acuerdos tomados:** 
 
-    Acuerdo 2022-03-01: comprobación de todo el trabajo realizado 
+* Acuerdo 2022-03-01: comprobación de todo el trabajo realizado 
 
-    Acuerdo 2022-03-02: arreglo de errores 
+* Acuerdo 2022-03-02: arreglo de errores 
 
-    Acuerdo 2022-03-03: despliegue de la aplicación 
-
- 
-
-Acta 2022-04 
-
-    Fecha de reunión: 17/12/2022 
-
-    Asistentes:  
-
-    Víctor Soto Berenguer 
-
-    Francisco de Paula Orozco Bernárdez-Zerpa 
-
-    Alfonso Cadenas Morales (decide-part-rota-3) 
-
-    Acuerdos tomados: 
-
-    Acuerdo 2022-04-01: consulta sobre fallo por una dependencia de autenticación. 
+* Acuerdo 2022-03-03: despliegue de la aplicación 
 
  
+**Acta 2022-04 **
 
-Acta 2022-05 
+**Fecha de reunión:** 17/12/2022 
 
-    Fecha de reunión: 18/12/2022 
+**Asistentes:**  
 
-    Asistentes:  
+* Víctor Soto Berenguer 
 
-    Víctor Soto Berenguer 
+* Francisco de Paula Orozco Bernárdez-Zerpa 
 
-    Francisco de Paula Orozco Bernárdez-Zerpa 
+* Alfonso Cadenas Morales (decide-part-rota-3) 
 
-    Rafael Estrada Ornedo 
+**Acuerdos tomados:** 
 
-    Acuerdos tomados: 
-
-    Acuerdo 2022-05-01: pasar todos los cambios ya completos y funcionales al fork principal. 
+* Acuerdo 2022-04-01: consulta sobre fallo por una dependencia de autenticación. 
 
  
+**Acta 2022-05 **
+
+* Fecha de reunión: 18/12/2022 
+
+* Asistentes:  
+
+* Víctor Soto Berenguer 
+
+* Francisco de Paula Orozco Bernárdez-Zerpa 
+
+* Rafael Estrada Ornedo 
+
+**Acuerdos tomados:**
+
+* Acuerdo 2022-05-01: pasar todos los cambios ya completos y funcionales al fork principal. 
+
 
 Resumen de total de reuniones empleadas en el equipo 
 
@@ -232,12 +152,21 @@ Resumen de total de reuniones empleadas en el equipo 
     Total de tiempo empleado en reuniones virtuales: 10 horas 
 
  
+## Plantilla de Commits 
 
- 
+La plantilla de Commits acordada por los tres equipos de decide-part-rota es la siguiente:
+`<type>: <description>
 
-Plantilla de Commits 
+[optional body]
 
-La plantilla de Commits acordada por los tres equipos de decide-part-rota es la siguiente: 
+(Important this is template to be erase before you do a commit. DO NOT FORGET TO ERASE ALL THE INFO IN THIS TEMPLATE!)
+Types of <type>:
+	fix: this commit patches a bug in your codebase
+	feat: this commit introduces a new feature to the codebase
+	test: this commit introduces new test for a funtionality in the codebase
+
+<description> An usuful an short summary  of the work done in the commit
+<body> A more in depth description of the new functionality (optional)`
 
  
 
